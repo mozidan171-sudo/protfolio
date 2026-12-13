@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222A17"/>
+      <stop offset="100%" stop-color="#323D25"/>
+    </linearGradient>
+    <linearGradient id="goldArea" x1="0" y1="160" x2="0" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A7E3B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9A7E3B" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="sageLine" x1="120" y1="0" x2="680" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BA685"/>
+      <stop offset="100%" stop-color="#D4B76A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect width="800" height="480" rx="20" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Engineering Grid -->
+  <g stroke="#9BA685" stroke-opacity="0.08" stroke-width="1">
+    <line x1="80" y1="60" x2="80" y2="420"/>
+    <line x1="200" y1="60" x2="200" y2="420"/>
+    <line x1="320" y1="60" x2="320" y2="420"/>
+    <line x1="440" y1="60" x2="440" y2="420"/>
+    <line x1="560" y1="60" x2="560" y2="420"/>
+    <line x1="680" y1="60" x2="680" y2="420"/>
+    <line x1="60" y1="120" x2="740" y2="120"/>
+    <line x1="60" y1="200" x2="740" y2="200"/>
+    <line x1="60" y1="280" x2="740" y2="280"/>
+    <line x1="60" y1="360" x2="740" y2="360"/>
+  </g>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="44" y="36" width="712" height="52" rx="12" fill="#28301C" stroke="#9A7E3B" stroke-opacity="0.35"/>
+  <circle cx="72" cy="62" r="5" fill="#9A7E3B"/>
+  <circle cx="90" cy="62" r="5" fill="#637545"/>
+  <circle cx="108" cy="62" r="5" fill="#9BA685" fill-opacity="0.5"/>
+  <rect x="136" y="55" width="168" height="14" rx="4" fill="#F2F2E8" fill-opacity="0.14"/>
+  <rect x="572" y="50" width="160" height="24" rx="12" fill="#9A7E3B" fill-opacity="0.18" stroke="#9A7E3B" stroke-opacity="0.5"/>
+  <text x="652" y="66" text-anchor="middle" fill="#E6CFA0" font-family="monospace" font-size="11" letter-spacing="1">PREDICTIVE PIPELINE</text>
+
+  <!-- Left Panel: Inventory & Feature Signals -->
+  <rect x="44" y="110" width="210" height="328" rx="14" fill="#28301C" fill-opacity="0.9" stroke="#9BA685" stroke-opacity="0.22"/>
+  <text x="66" y="142" fill="#9BA685" font-family="monospace" font-size="11" letter-spacing="1.2">INPUT FEATURES</text>
+
+  <!-- Feature Bars -->
+  <rect x="66" y="164" width="166" height="44" rx="8" fill="#323D25"/>
+  <text x="78" y="182" fill="#E4E6DA" font-family="sans-serif" font-size="11">Daily Covers &amp; Orders</text>
+  <rect x="78" y="191" width="136" height="5" rx="2.5" fill="#28301C"/>
+  <rect x="78" y="191" width="104" height="5" rx="2.5" fill="#9A7E3B"/>
+
+  <rect x="66" y="220" width="166" height="44" rx="8" fill="#323D25"/>
+  <text x="78" y="238" fill="#E4E6DA" font-family="sans-serif" font-size="11">Prep Batch &amp; Shelf Life</text>
+  <rect x="78" y="247" width="136" height="5" rx="2.5" fill="#28301C"/>
+  <rect x="78" y="247" width="88" height="5" rx="2.5" fill="#9BA685"/>
+
+  <rect x="66" y="276" width="166" height="44" rx="8" fill="#323D25"/>
+  <text x="78" y="294" fill="#E4E6DA" font-family="sans-serif" font-size="11">Day-of-Week Seasonality</text>
+  <rect x="78" y="303" width="136" height="5" rx="2.5" fill="#28301C"/>
+  <rect x="78" y="303" width="118" height="5" rx="2.5" fill="#9A7E3B"/>
+
+  <rect x="66" y="332" width="166" height="44" rx="8" fill="#323D25"/>
+  <text x="78" y="350" fill="#E4E6DA" font-family="sans-serif" font-size="11">Menu Item Velocity</text>
+  <rect x="78" y="359" width="136" height="5" rx="2.5" fill="#28301C"/>
+  <rect x="78" y="359" width="76" height="5" rx="2.5" fill="#637545"/>
+
+  <text x="66" y="414" fill="#9A7E3B" font-family="monospace" font-size="10">PREPROCESSING -> MODEL</text>
+
+  <!-- Right Main Panel: Forecast & Waste Reduction Chart -->
+  <rect x="274" y="110" width="482" height="328" rx="14" fill="#28301C" fill-opacity="0.9" stroke="#9A7E3B" stroke-opacity="0.28"/>
+  <text x="300" y="142" fill="#9BA685" font-family="monospace" font-size="11" letter-spacing="1.2">INVENTORY DEMAND VS. WASTE FORECAST</text>
+
+  <!-- Legend -->
+  <circle cx="574" cy="138" r="4" fill="#9BA685"/>
+  <text x="584" y="142" fill="#E4E6DA" font-family="sans-serif" font-size="10">Historical</text>
+  <circle cx="654" cy="138" r="4" fill="#D4B76A"/>
+  <text x="664" y="142" fill="#E4E6DA" font-family="sans-serif" font-size="10">Predicted</text>
+
+  <!-- Bar chart background series -->
+  <g fill="#637545" fill-opacity="0.35">
+    <rect x="308" y="290" width="24" height="100" rx="4"/>
+    <rect x="358" y="264" width="24" height="126" rx="4"/>
+    <rect x="408" y="276" width="24" height="114" rx="4"/>
+    <rect x="458" y="240" width="24" height="150" rx="4"/>
+    <rect x="508" y="252" width="24" height="138" rx="4"/>
+    <rect x="558" y="220" width="24" height="170" rx="4"/>
+    <rect x="608" y="232" width="24" height="158" rx="4"/>
+    <rect x="658" y="210" width="24" height="180" rx="4"/>
+  </g>
+
+  <!-- Area under predicted curve -->
+  <path d="M320 280 C355 245, 385 268, 420 250 C455 232, 485 215, 520 226 C555 237, 585 190, 620 202 C655 214, 675 186, 706 178 L706 390 L320 390 Z" fill="url(#goldArea)"/>
+
+  <!-- Baseline Dashed Curve -->
+  <path d="M320 315 C365 295, 405 310, 445 288 C485 266, 525 278, 565 256 C605 234, 655 248, 706 230" stroke="#9BA685" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+
+  <!-- Predicted Solid Curve -->
+  <path d="M320 280 C355 245, 385 268, 420 250 C455 232, 485 215, 520 226 C555 237, 585 190, 620 202 C655 214, 675 186, 706 178" stroke="url(#sageLine)" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- Data Nodes -->
+  <g fill="#28301C" stroke="#D4B76A" stroke-width="2.5">
+    <circle cx="320" cy="280" r="5"/>
+    <circle cx="420" cy="250" r="5"/>
+    <circle cx="520" cy="226" r="5"/>
+    <circle cx="620" cy="202" r="5"/>
+    <circle cx="706" cy="178" r="6" fill="#9A7E3B"/>
+  </g>
+
+  <!-- Axis Line -->
+  <line x1="300" y1="390" x2="730" y2="390" stroke="#9BA685" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="300" y="414" fill="#9BA685" font-family="monospace" font-size="10">T-6d</text>
+  <text x="415" y="414" fill="#9BA685" font-family="monospace" font-size="10">T-3d</text>
+  <text x="530" y="414" fill="#9BA685" font-family="monospace" font-size="10">TODAY</text>
+  <text x="645" y="414" fill="#D4B76A" font-family="monospace" font-size="10">FORECAST HORIZON</text>
+</svg>

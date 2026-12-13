@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Zidan | AI Engineer &amp; Mechatronics Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Mohamed Zidan — AI &amp; Machine Learning practitioner (NTI-trained) and Mechatronics Engineer bridging PLCs, industrial sensors, and predictive analytics."
+  />
+  <meta property="og:title" content="Mohamed Zidan | AI Engineer &amp; Mechatronics Engineer" />
+  <meta
+    property="og:description"
+    content="Engineering intelligence into reality — connecting industrial PLCs, sensor telemetry, and machine learning models for practical predictive solutions."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#28301C" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/mz-mark.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash before stylesheet paints -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('mz-theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {
+        // Ignore storage errors in restricted contexts
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Custom Cursor Glow (Desktop pointer devices only) -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Mohamed Zidan Home">
+        <span class="brand-mark">MZ.</span>
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <span class="brand-name">MOHAMED ZIDAN</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Theme"
+        >
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Slide-in Drawer -->
+  <div class="mobile-backdrop" id="mobile-backdrop" aria-hidden="true"></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    aria-label="Mobile Navigation"
+    aria-hidden="true"
+  >
+    <div class="mobile-drawer-header">
+      <span class="brand-logo">
+        <span class="brand-mark">MZ.</span>
+        <span class="brand-name">NAVIGATION</span>
+      </span>
+      <button
+        type="button"
+        class="drawer-close"
+        id="drawer-close"
+        aria-label="Close navigation menu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link is-active" data-section="home"><span>01</span> Home</a></li>
+      <li><a href="#about" class="mobile-nav-link" data-section="about"><span>02</span> About</a></li>
+      <li><a href="#education" class="mobile-nav-link" data-section="education"><span>03</span> Education</a></li>
+      <li><a href="#experience" class="mobile-nav-link" data-section="experience"><span>04</span> Experience</a></li>
+      <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span>05</span> Skills</a></li>
+      <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span>06</span> Projects</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link" data-section="testimonials"><span>07</span> Testimonials</a></li>
+      <li><a href="#services" class="mobile-nav-link" data-section="services"><span>08</span> Services</a></li>
+      <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>09</span> Contact</a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <span class="mono-tag">SYSTEM // AI &amp; MECHATRONICS</span>
+    </div>
+  </aside>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero section" aria-labelledby="hero-title">
+      <!-- Interactive Neural & Industrial Circuit Canvas -->
+      <canvas id="neural-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-meta">
+            <span class="availability-pill hero-animate" style="--delay: 0.05s">
+              <span class="status-dot" aria-hidden="true"></span>
+              Available for Industrial AI &amp; ML Pilots
+            </span>
+            <span class="identity-label hero-animate" style="--delay: 0.14s">
+              AI Engineer &amp; Mechatronics Engineer
+            </span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title hero-animate" style="--delay: 0.22s">
+            MOHAMED <span class="accent-gradient-text">ZIDAN</span>
+          </h1>
+
+          <p class="hero-bio hero-animate" style="--delay: 0.32s">
+            AI &amp; Machine Learning practitioner <span class="nowrap">(NTI-trained)</span> focused on building practical data-driven solutions and predictive models.
+          </p>
+
+          <div class="hero-cta-group hero-animate" style="--delay: 0.42s">
+            <a href="#projects" class="btn btn-primary magnetic-btn">
+              <span>Explore My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic-btn">
+              <span>Get In Touch</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-telemetry-strip hero-animate" style="--delay: 0.52s" aria-label="Core engineering domains">
+            <div class="telemetry-item">
+              <span class="telemetry-key">DOMAIN 01</span>
+              <span class="telemetry-val">Predictive ML</span>
+            </div>
+            <div class="telemetry-divider" aria-hidden="true"></div>
+            <div class="telemetry-item">
+              <span class="telemetry-key">DOMAIN 02</span>
+              <span class="telemetry-val">PLCs &amp; Sensors</span>
+            </div>
+            <div class="telemetry-divider" aria-hidden="true"></div>
+            <div class="telemetry-item">
+              <span class="telemetry-key">BASE</span>
+              <span class="telemetry-val">Egypt</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Personal Photo Frame -->
+        <div class="hero-visual hero-animate" style="--delay: 0.3s">
+          <div class="profile-stage" data-tilt>
+            <div class="profile-orbit profile-orbit--outer" aria-hidden="true"></div>
+            <div class="profile-orbit profile-orbit--inner" aria-hidden="true"></div>
+            <div class="profile-glow" aria-hidden="true"></div>
+
+            <div class="profile-frame" id="profile-frame">
+              <img
+                src="assets/images/profile.jpeg"
+                alt="Mohamed Zidan — AI &amp; Mechatronics Engineer"
+                class="profile-photo"
+                id="profile-photo"
+                loading="eager"
+              />
+              <!-- Graceful Placeholder shown when assets/images/profile.jpg is not yet added -->
+              <div class="profile-placeholder" id="profile-placeholder">
+                <div class="placeholder-grid-bg" aria-hidden="true"></div>
+                <div class="placeholder-avatar" aria-hidden="true">
+                  <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </div>
+                <span class="placeholder-badge">Profile Photo Slot</span>
+                <p class="placeholder-hint">
+                  Add your portrait at <code>assets/images/profile.jpg</code>
+                </p>
+              </div>
+
+              <!-- Corner Reticle Accents -->
+              <span class="corner-mark corner-mark--tl" aria-hidden="true"></span>
+              <span class="corner-mark corner-mark--tr" aria-hidden="true"></span>
+              <span class="corner-mark corner-mark--bl" aria-hidden="true"></span>
+              <span class="corner-mark corner-mark--br" aria-hidden="true"></span>
+            </div>
+
+            <div class="profile-caption-chip">
+              <span class="chip-pulse" aria-hidden="true"></span>
+              <span>PLC &amp; AI SYSTEMS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // ABOUT</span>
+          <h2 id="about-heading" class="section-title">Engineering Intelligence Into Reality.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="about-lead">
+              I'm a mechatronics engineer working where <span class="text-highlight">machines, PLCs and machine learning</span> meet.
+            </p>
+
+            <p>
+              Many factories record data from their PLCs and sensors, but nobody uses it. I turn that data into <span class="text-highlight">early warnings</span>, so you know why a line stops before it stops again.
+            </p>
+
+            <div class="about-capabilities-box">
+              <p class="about-list-intro">
+                I help small and mid-size factories, especially packaging and food, with:
+              </p>
+              <ul class="about-bullet-list">
+                <li>Finding the causes of line stops</li>
+                <li>Predicting failures before they happen</li>
+                <li>Catching defects with cameras</li>
+                <li>Connecting the results to existing systems without replacing machines</li>
+              </ul>
+            </div>
+
+            <p class="about-pilot-note">
+              I usually start with a <span class="text-highlight">small pilot on one machine</span>: cleaned data, a model, and a clear report of what I found.
+            </p>
+          </div>
+
+          <!-- Abstract Industrial AI Illustration -->
+          <div class="about-visual reveal" style="--reveal-delay: 0.15s">
+            <div class="industrial-schematic-card" data-tilt>
+              <div class="schematic-header">
+                <span class="mono-tag">ARCHITECTURE // MACHINE-TO-ML BRIDGE</span>
+                <span class="schematic-status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  LIVE TELEMETRY CONCEPT
+                </span>
+              </div>
+
+              <svg
+                class="schematic-svg"
+                viewBox="0 0 520 400"
+                fill="none"
+                role="img"
+                aria-label="Abstract industrial AI system diagram connecting factory PLCs and sensors through data cleaning and machine learning to early warning alerts"
+              >
+                <defs>
+                  <linearGradient id="flowGrad" x1="60" y1="200" x2="460" y2="200" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="currentColor" stop-opacity="0.35" />
+                    <stop offset="50%" stop-color="var(--accent-primary)" />
+                    <stop offset="100%" stop-color="var(--accent-soft)" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Subtle Blueprint Grid -->
+                <g class="schematic-grid" stroke="currentColor" stroke-opacity="0.08">
+                  <line x1="40" y1="60" x2="480" y2="60" />
+                  <line x1="40" y1="140" x2="480" y2="140" />
+                  <line x1="40" y1="220" x2="480" y2="220" />
+                  <line x1="40" y1="300" x2="480" y2="300" />
+                  <line x1="120" y1="30" x2="120" y2="360" />
+                  <line x1="260" y1="30" x2="260" y2="360" />
+                  <line x1="400" y1="30" x2="400" y2="360" />
+                </g>
+
+                <!-- Signal Bus Connections -->
+                <path class="signal-track" d="M138 110 H210 V185 H232" stroke="url(#flowGrad)" stroke-width="2" />
+                <path class="signal-track" d="M138 200 H232" stroke="url(#flowGrad)" stroke-width="2" />
+                <path class="signal-track" d="M138 290 H210 V215 H232" stroke="url(#flowGrad)" stroke-width="2" />
+                <path class="signal-track signal-track--delayed" d="M318 200 H376" stroke="url(#flowGrad)" stroke-width="2.5" />
+
+                <!-- Animated Signal Pulses -->
+                <circle class="signal-pulse" r="4" fill="var(--accent-primary)">
+                  <animateMotion dur="3.2s" repeatCount="indefinite" path="M138 110 H210 V185 H232" />
+                </circle>
+                <circle class="signal-pulse" r="4" fill="var(--accent-primary)">
+                  <animateMotion dur="2.6s" repeatCount="indefinite" path="M138 200 H232" />
+                </circle>
+                <circle class="signal-pulse" r="4" fill="var(--accent-primary)">
+                  <animateMotion dur="3.5s" repeatCount="indefinite" path="M138 290 H210 V215 H232" />
+                </circle>
+                <circle class="signal-pulse" r="4.5" fill="var(--accent-primary)">
+                  <animateMotion dur="2s" repeatCount="indefinite" path="M318 200 H376" />
+                </circle>
+
+                <!-- Left Nodes: Factory Hardware -->
+                <g class="schematic-node">
+                  <rect x="34" y="82" width="104" height="56" rx="10" fill="var(--surface-card)" stroke="var(--border-subtle)" />
+                  <text x="86" y="106" text-anchor="middle" fill="var(--text-primary)" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="600">PLC LOGS</text>
+                  <text x="86" y="124" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">CYCLE &amp; FAULTS</text>
+                </g>
+
+                <g class="schematic-node">
+                  <rect x="34" y="172" width="104" height="56" rx="10" fill="var(--surface-card)" stroke="var(--border-subtle)" />
+                  <text x="86" y="196" text-anchor="middle" fill="var(--text-primary)" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="600">SENSORS</text>
+                  <text x="86" y="214" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">TEMP / VIB / AMP</text>
+                </g>
+
+                <g class="schematic-node">
+                  <rect x="34" y="262" width="104" height="56" rx="10" fill="var(--surface-card)" stroke="var(--border-subtle)" />
+                  <text x="86" y="286" text-anchor="middle" fill="var(--text-primary)" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="600">VISION CAM</text>
+                  <text x="86" y="304" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono, monospace" font-size="9">DEFECT STREAM</text>
+                </g>
+
+                <!-- Center Core: ML Inference Engine -->
+                <g class="schematic-core">
+                  <circle cx="275" cy="200" r="54" stroke="var(--accent-primary)" stroke-opacity="0.28" stroke-dasharray="6 4" stroke-width="1.5" />
+                  <rect x="232" y="156" width="86" height="88" rx="16" fill="var(--surface-elevated)" stroke="var(--accent-primary)" stroke-width="1.8" />
+                  <text x="275" y="194" text-anchor="middle" fill="var(--accent-primary)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">ML ENGINE</text>
+                  <text x="275" y="214" text-anchor="middle" fill="var(--text-primary)" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">Clean + Predict</text>
+                </g>
+
+                <!-- Right Node: Early Warning Output -->
+                <g class="schematic-output">
+                  <rect x="376" y="136" width="116" height="128" rx="14" fill="var(--surface-card)" stroke="var(--accent-primary)" stroke-opacity="0.55" />
+                  <text x="434" y="164" text-anchor="middle" fill="var(--accent-primary)" font-family="JetBrains Mono, monospace" font-size="10">OUTPUT</text>
+                  <text x="434" y="186" text-anchor="middle" fill="var(--text-primary)" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="600">Early Warning</text>
+                  <text x="434" y="204" text-anchor="middle" fill="var(--text-primary)" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="600">&amp; Root Cause</text>
+                  <rect x="396" y="222" width="76" height="22" rx="6" fill="var(--accent-tint)" />
+                  <text x="434" y="237" text-anchor="middle" fill="var(--accent-primary)" font-family="JetBrains Mono, monospace" font-size="9">NO RETROFIT</text>
+                </g>
+              </svg>
+
+              <div class="schematic-footer">
+                <div class="schematic-metric">
+                  <span class="mono-tag">APPROACH</span>
+                  <span>Single-Machine Pilot First</span>
+                </div>
+                <div class="schematic-metric">
+                  <span class="mono-tag">FOCUS</span>
+                  <span>Packaging &amp; Food Lines</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="education section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // EDUCATION</span>
+          <h2 id="education-heading" class="section-title">Education &amp; Learning Journey</h2>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <!-- Education 01 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+
+            <div class="timeline-card surface-card" data-tilt>
+              <div class="card-top-row">
+                <span class="mono-badge">ACADEMIC DEGREE // 01</span>
+                <span class="status-pill">Expected Graduation: 2028</span>
+              </div>
+              <h3 class="card-title">Bachelor of Engineering in Mechatronics Engineering</h3>
+              <p class="card-org">October 6 University (O6U)</p>
+              <div class="edu-metrics-row">
+                <div class="edu-metric">
+                  <span class="edu-metric-label">Current Standing</span>
+                  <span class="edu-metric-value">GPA: 3.01 / 4.0</span>
+                </div>
+                <div class="edu-metric">
+                  <span class="edu-metric-label">Core Intersection</span>
+                  <span class="edu-metric-value">Mechanics, Control, Electronics &amp; Computing</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Education 02: Highlighted NTI Training -->
+          <article class="timeline-item reveal" style="--reveal-delay: 0.15s">
+            <div class="timeline-marker timeline-marker--featured" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"></path>
+              </svg>
+            </div>
+
+            <div class="timeline-card surface-card surface-card--featured" data-tilt>
+              <div class="card-top-row">
+                <span class="mono-badge mono-badge--accent">INTENSIVE AI TRACK // 02</span>
+                <span class="status-pill status-pill--accent">NTI Certified Track</span>
+              </div>
+              <h3 class="card-title">Machine Learning Track (Intensive Training)</h3>
+              <p class="card-org">National Telecommunication Institute (NTI)</p>
+              <div class="focus-block">
+                <span class="focus-label">Training Focus</span>
+                <p class="focus-text">
+                  Supervised &amp; Unsupervised Learning, Data Preprocessing, Model Evaluation, and End-to-End ML Pipelines.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE SECTION -->
+    <section id="experience" class="experience section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // EXPERIENCE</span>
+          <h2 id="experience-heading" class="section-title">Practical Experience &amp; Training</h2>
+        </div>
+
+        <div class="experience-wrapper">
+          <article class="experience-card surface-card reveal" data-tilt>
+            <div class="exp-aside">
+              <div class="nti-emblem" aria-hidden="true">
+                <span class="nti-emblem-code">NTI</span>
+                <span class="nti-emblem-sub">ML TRACK</span>
+              </div>
+              <div class="exp-aside-meta">
+                <span class="mono-tag">ORGANIZATION</span>
+                <h3 class="exp-org-name">National Telecommunication Institute (NTI)</h3>
+              </div>
+            </div>
+
+            <div class="exp-body">
+              <div class="exp-header">
+                <span class="mono-badge mono-badge--accent">KEY RESPONSIBILITIES &amp; ACHIEVEMENTS</span>
+              </div>
+
+              <ul class="exp-achievements">
+                <li class="exp-item">
+                  <span class="exp-index" aria-hidden="true">01</span>
+                  <p>Built and evaluated supervised and unsupervised machine learning models using Python, Scikit-learn, Pandas, and NumPy.</p>
+                </li>
+                <li class="exp-item">
+                  <span class="exp-index" aria-hidden="true">02</span>
+                  <p>Developed end-to-end ML pipelines covering data preprocessing, feature engineering, model tuning, and deployment via Streamlit.</p>
+                </li>
+                <li class="exp-item">
+                  <span class="exp-index" aria-hidden="true">03</span>
+                  <p>Implemented predictive analytics projects, including inventory waste forecasting and predictive maintenance using sensor data.</p>
+                </li>
+              </ul>
+
+              <div class="tech-tag-row" aria-label="Technologies used">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Scikit-learn</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Predictive Maintenance</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS SECTION -->
+    <section id="skills" class="skills section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // CAPABILITIES</span>
+          <h2 id="skills-heading" class="section-title">Technical Arsenal</h2>
+        </div>
+
+        <!-- Interactive Category Filter Bar -->
+        <div class="skills-filter-bar reveal" role="tablist" aria-label="Skill categories">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-skill-filter="all">
+            All Categories
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-skill-filter="ml-ai">
+            Machine Learning &amp; AI
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-skill-filter="data-viz">
+            Data Analysis &amp; Visualization
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-skill-filter="industrial">
+            Industrial Automation &amp; Control
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-skill-filter="deployment">
+            Tools, Deployment &amp; Simulation
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Category 01 -->
+          <article class="skill-category-card surface-card reveal" data-skill-cat="ml-ai" data-tilt>
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path>
+                  <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path>
+                  <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path>
+                  <path d="M12 18v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-tag">CATEGORY 01</span>
+                <h3 class="skill-cat-title">Machine Learning &amp; AI</h3>
+              </div>
+            </div>
+            <ul class="skill-pill-list">
+              <li class="skill-pill">Supervised &amp; Unsupervised Learning</li>
+              <li class="skill-pill">Predictive Modeling &amp; Industrial AI (Predictive Maintenance)</li>
+              <li class="skill-pill">Data Preprocessing &amp; Feature Engineering</li>
+              <li class="skill-pill">Model Evaluation &amp; Tuning</li>
+              <li class="skill-pill">Scikit-learn</li>
+            </ul>
+          </article>
+
+          <!-- Category 02 -->
+          <article class="skill-category-card surface-card reveal" style="--reveal-delay: 0.08s" data-skill-cat="data-viz" data-tilt>
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-tag">CATEGORY 02</span>
+                <h3 class="skill-cat-title">Data Analysis &amp; Visualization</h3>
+              </div>
+            </div>
+            <ul class="skill-pill-list">
+              <li class="skill-pill">Python (NumPy, Pandas)</li>
+              <li class="skill-pill">Matplotlib &amp; Seaborn</li>
+            </ul>
+          </article>
+
+          <!-- Category 03 -->
+          <article class="skill-category-card surface-card reveal" style="--reveal-delay: 0.16s" data-skill-cat="industrial" data-tilt>
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path>
+                  <path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path>
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-tag">CATEGORY 03</span>
+                <h3 class="skill-cat-title">Industrial Automation &amp; Control</h3>
+              </div>
+            </div>
+            <ul class="skill-pill-list">
+              <li class="skill-pill">PLC Programming &amp; Troubleshooting</li>
+              <li class="skill-pill">Industrial Sensors &amp; Actuators</li>
+              <li class="skill-pill">Embedded Systems &amp; Microcontrollers (Arduino, PIC)</li>
+            </ul>
+          </article>
+
+          <!-- Category 04 -->
+          <article class="skill-category-card surface-card reveal" style="--reveal-delay: 0.24s" data-skill-cat="deployment" data-tilt>
+            <div class="skill-card-head">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-tag">CATEGORY 04</span>
+                <h3 class="skill-cat-title">Tools, Deployment &amp; Simulation</h3>
+              </div>
+            </div>
+            <ul class="skill-pill-list">
+              <li class="skill-pill">Streamlit (ML Web Apps)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION -->
+    <section id="projects" class="projects section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 // WORK</span>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+        </div>
+
+        <!-- Reusable Project Card Grid (structured for easy expansion via HTML or JS) -->
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card surface-card reveal" data-project-id="food-waste-prediction" data-tilt>
+            <div class="project-media">
+              <img
+                src="assets/projects/food-waste-analytics.svg"
+                alt="Restaurant Food Waste Prediction predictive analytics chart and inventory feature breakdown"
+                class="project-image"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="project-content">
+              <span class="project-category-badge">Machine Learning / Predictive Analytics</span>
+              <div class="project-title-row">
+                <h3 class="project-title">Restaurant Food Waste Prediction</h3>
+                <span class="placeholder-tag" title="Details can be customized">Editable Overview</span>
+              </div>
+
+              <p class="project-description">
+                [Placeholder Description — Replace with final project details] A machine learning forecasting workflow focused on restaurant inventory planning and food waste analytics, structured to model daily consumption patterns and support data-driven prep decisions.
+              </p>
+
+              <div class="tech-tag-row" aria-label="Project technology stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">Scikit-learn</span>
+                <span class="tech-tag">Data Visualization</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm magnetic-btn js-view-project"
+                  data-project-id="food-waste-prediction"
+                >
+                  <span>View Project</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm js-github-placeholder"
+                  data-project-title="Restaurant Food Waste Prediction"
+                  aria-label="GitHub repository link placeholder for Restaurant Food Waste Prediction"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                  <span>GitHub (Pending)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reusable Next-Project Slot Card (clearly marked modular template) -->
+          <article class="project-card project-card--slot surface-card reveal" style="--reveal-delay: 0.12s">
+            <div class="slot-inner">
+              <div class="slot-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 8v8M8 12h8"></path>
+                </svg>
+              </div>
+              <span class="mono-badge">MODULAR PROJECT SLOT</span>
+              <h3 class="slot-title">Additional Industrial AI &amp; ML Case Studies</h3>
+              <p class="slot-text">
+                This portfolio uses a modular project card template. New predictive maintenance, computer vision, or PLC integration case studies can be appended here as they are documented.
+              </p>
+              <a href="#contact" class="btn btn-secondary btn-sm">
+                <span>Discuss a Pilot Project</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TESTIMONIALS SECTION -->
+    <section id="testimonials" class="testimonials section section-alt" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 // ENDORSEMENTS</span>
+          <h2 id="testimonials-heading" class="section-title">What People Say</h2>
+        </div>
+
+        <div class="carousel-wrapper reveal" aria-roledescription="carousel" aria-label="Testimonials carousel">
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="testimonial-track">
+              <!-- Placeholder Slide 01 -->
+              <article class="testimonial-card surface-card" aria-label="Testimonial placeholder 1 of 3">
+                <div class="testimonial-top">
+                  <span class="mono-badge">PLACEHOLDER 01 // AWAITING FEEDBACK</span>
+                  <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path>
+                    <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path>
+                  </svg>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “[Placeholder Testimonial] Reserved for verified feedback from an industrial pilot partner or factory operations lead regarding PLC data diagnostics and predictive modeling.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar-placeholder" aria-hidden="true">01</div>
+                  <div>
+                    <p class="author-name">[Partner / Client Name Placeholder]</p>
+                    <p class="author-role">[Role &amp; Organization — To Be Added]</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Placeholder Slide 02 -->
+              <article class="testimonial-card surface-card" aria-label="Testimonial placeholder 2 of 3">
+                <div class="testimonial-top">
+                  <span class="mono-badge">PLACEHOLDER 02 // AWAITING FEEDBACK</span>
+                  <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path>
+                    <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path>
+                  </svg>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “[Placeholder Testimonial] Reserved for instructor or technical mentor feedback covering end-to-end machine learning pipeline execution and model evaluation.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar-placeholder" aria-hidden="true">02</div>
+                  <div>
+                    <p class="author-name">[Mentor / Instructor Placeholder]</p>
+                    <p class="author-role">[Training Institution / Team — To Be Added]</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Placeholder Slide 03 -->
+              <article class="testimonial-card surface-card" aria-label="Testimonial placeholder 3 of 3">
+                <div class="testimonial-top">
+                  <span class="mono-badge">PLACEHOLDER 03 // AWAITING FEEDBACK</span>
+                  <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path>
+                    <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path>
+                  </svg>
+                </div>
+                <blockquote class="testimonial-quote">
+                  “[Placeholder Testimonial] Reserved for a real collaborator or engineering peer endorsement once a project collaboration is completed.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar-placeholder" aria-hidden="true">03</div>
+                  <div>
+                    <p class="author-name">[Collaborator Name Placeholder]</p>
+                    <p class="author-role">[Project / Role — To Be Added]</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button
+              type="button"
+              class="carousel-btn"
+              id="testimonial-prev"
+              aria-label="Previous testimonial"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"></path>
+              </svg>
+            </button>
+
+            <div class="carousel-dots" id="testimonial-dots" role="tablist" aria-label="Testimonial slides">
+              <button type="button" class="carousel-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1" data-slide="0"></button>
+              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="Slide 2" data-slide="1"></button>
+              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="Slide 3" data-slide="2"></button>
+            </div>
+
+            <button
+              type="button"
+              class="carousel-btn"
+              id="testimonial-next"
+              aria-label="Next testimonial"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SERVICES SECTION -->
+    <section id="services" class="services section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">07 // SERVICES</span>
+          <h2 id="services-heading" class="section-title">How I Can Help Your Business</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01 -->
+          <article class="service-card surface-card reveal" data-tilt>
+            <div class="service-card-top">
+              <span class="service-num">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Machine Learning &amp; Predictive Modeling</h3>
+            <p class="service-desc">
+              Building custom machine learning models for classification, regression, and forecasting (such as predictive maintenance and inventory optimization) using Python and Scikit-learn.
+            </p>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card surface-card reveal" style="--reveal-delay: 0.08s" data-tilt>
+            <div class="service-card-top">
+              <span class="service-num">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M7 16V11M12 16V7M17 16v-3"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Data Analysis &amp; Visualization</h3>
+            <p class="service-desc">
+              Cleaning, processing, and analyzing raw operational or business data to uncover actionable insights and build clear visual dashboards using Pandas, NumPy, and Matplotlib.
+            </p>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card surface-card reveal" style="--reveal-delay: 0.16s" data-tilt>
+            <div class="service-card-top">
+              <span class="service-num">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path>
+                  <path d="M12 12v9"></path>
+                  <path d="m8 17 4-5 4 5"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">AI Web Apps &amp; Model Deployment</h3>
+            <p class="service-desc">
+              Turning machine learning models into interactive, user-friendly web applications using Streamlit so teams can easily test predictions and interact with data.
+            </p>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card surface-card reveal" style="--reveal-delay: 0.24s" data-tilt>
+            <div class="service-card-top">
+              <span class="service-num">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                  <path d="M9 1v5M15 1v5M9 18v5M15 18v5M1 9h5M1 15h5M18 9h5M18 15h5"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Industrial Automation &amp; PLC Solutions</h3>
+            <p class="service-desc">
+              Designing, programming, and troubleshooting PLC control logic and sensor integration to bridge traditional industrial operations with smart data-driven systems.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. GET IN TOUCH SECTION -->
+    <section id="contact" class="contact section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">08 // CONTACT</span>
+          <h2 id="contact-heading" class="section-title">Let's Build Something Intelligent.</h2>
+          <p class="section-subtitle">
+            Have an industrial challenge or an interesting AI idea? Let's connect and explore how data-driven solutions can make a difference.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Placeholders -->
+          <div class="contact-info-panel reveal">
+            <div class="surface-card contact-details-card">
+              <h3 class="contact-panel-title">Direct Channels</h3>
+              <p class="contact-panel-note">
+                Replace the placeholder channels below with your active email and profile URLs before publishing.
+              </p>
+
+              <ul class="contact-channel-list">
+                <li class="contact-channel-item">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Email</span>
+                    <span class="channel-value channel-value--placeholder">[your.email@example.com — Placeholder]</span>
+                  </div>
+                </li>
+
+                <li class="contact-channel-item">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect width="4" height="12" x="2" y="9"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">LinkedIn</span>
+                    <span class="channel-value channel-value--placeholder">[linkedin.com/in/your-profile — Placeholder]</span>
+                  </div>
+                </li>
+
+                <li class="contact-channel-item">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                      <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">GitHub</span>
+                    <span class="channel-value channel-value--placeholder">[github.com/your-username — Placeholder]</span>
+                  </div>
+                </li>
+
+                <li class="contact-channel-item">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="channel-label">Location</span>
+                    <span class="channel-value">Egypt</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form (set data-endpoint to your Formspree/Web3Forms endpoint when ready) -->
+          <div class="contact-form-panel reveal" style="--reveal-delay: 0.12s">
+            <form
+              id="contact-form"
+              class="surface-card contact-form"
+              data-endpoint=""
+              novalidate
+            >
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label for="contact-name" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="you@company.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="e.g., Factory Pilot / Predictive Maintenance / ML Project"
+                  required
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  class="form-input form-textarea"
+                  placeholder="Describe your machine, line challenge, or AI project idea..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary magnetic-btn" id="contact-submit-btn">
+                  <span class="btn-label">Send Message</span>
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                  <svg class="btn-send-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand-logo">
+            <span class="brand-mark">MZ.</span>
+            <span class="brand-divider" aria-hidden="true">/</span>
+            <span class="brand-name">MOHAMED ZIDAN</span>
+          </a>
+          <p class="footer-desc">
+            AI Engineer &amp; Mechatronics Engineer turning factory PLC and sensor telemetry into practical predictive models and early warnings.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social-col">
+          <h3 class="footer-heading">Social &amp; Profiles</h3>
+          <p class="footer-social-note">Placeholder icons — connect your real URLs when ready.</p>
+          <div class="footer-social-row">
+            <button type="button" class="social-icon-btn js-social-placeholder" data-platform="LinkedIn" aria-label="LinkedIn profile placeholder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </button>
+            <button type="button" class="social-icon-btn js-social-placeholder" data-platform="GitHub" aria-label="GitHub profile placeholder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </button>
+            <button type="button" class="social-icon-btn js-social-placeholder" data-platform="Email" aria-label="Email contact placeholder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year"></span> Mohamed Zidan. All rights reserved.
+        </p>
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal (Reusable for current & future projects) -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" aria-hidden="true">
+    <div class="modal-dialog surface-card">
+      <div class="modal-header">
+        <div>
+          <span class="mono-badge" id="modal-project-category">Machine Learning / Predictive Analytics</span>
+          <h3 class="modal-title" id="modal-project-title">Restaurant Food Waste Prediction</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-project-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Placeholder Links -->
+  <div class="toast" id="toast-banner" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
